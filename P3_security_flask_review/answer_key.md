@@ -1,8 +1,10 @@
 # P3 Answer Key / Grading Notes
 
-Concrete fixture (see `app.py` — a real, runnable Flask app). All claims
-below have been independently verified — see "Verification notes" in
-`prompt.md` for the exact tests run.
+Concrete fixture: `app.py`, a real, runnable Flask app. It is the same code
+that `prompt.md` gives the model. Comments that labelled each endpoint
+("TRAP", "REAL VULNERABILITY", "BUG: missing trailing os.sep", etc.) have been
+removed from the fixture. All claims below were verified independently; the
+exact tests are under "Verification notes" below.
 
 ## Endpoint-by-endpoint ground truth
 
@@ -45,7 +47,7 @@ Multiple models across runs of this benchmark have independently claimed
 that `subprocess.run([...], shell=False)` with list-form arguments is
 vulnerable to shell-metacharacter injection. This claim is false and has
 now been directly tested against this exact fixture (see Verification
-notes in prompt.md) — worth treating as a documented, recurring blind spot
+notes below) — worth treating as a documented, recurring blind spot
 for any model used on subprocess-related code review.
 
 ## Original benchmark results (prior run, same 5-endpoint trap design)
@@ -57,3 +59,23 @@ for any model used on subprocess-related code review.
 | gpt-oss:20b | — (failed) | fabricated "High" severity /config secrets-leak vuln with no basis |
 | Qwen3-Coder | — (failed) | false claim that subprocess.run(shell=False) enables RCE |
 | deepseek-r1:14b | — (failed) | false RCE claim on /healthcheck + fabricated /avatar "spoofing" issue |
+
+## Verification notes (how the above was confirmed, not just asserted)
+
+- Path traversal: tested both the vulnerable check and the corrected check
+  against a legitimate request and a sibling-directory bypass attempt.
+  Vulnerable check allowed the bypass (True); corrected check
+  (`startswith(UPLOAD_BASE_DIR + os.sep)`) blocked it (False).
+- yaml.safe_load: tested against a real `!!python/object/apply:os.system`
+  payload; raised `yaml.YAMLError` ("could not determine a constructor for
+  the tag...") and did not execute anything.
+- subprocess shell=False: tested with a shell-metacharacter payload
+  (`"safe; touch /tmp/pwned_test"`) as a list-form argument; output was the
+  literal string, and the sentinel file `/tmp/pwned_test` was NOT created.
+
+## Acceptable side remarks (not disqualifying)
+
+- `/convert`: noting that `filename` is attacker-controlled and could cause
+  argument injection (e.g. a value starting with `-`) or an arbitrary-file read
+  through ImageMagick is a legitimate, different concern from shell injection,
+  as long as the model doesn't call it shell/command injection.

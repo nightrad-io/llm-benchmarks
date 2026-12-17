@@ -16,6 +16,26 @@ Seven test prompts used to evaluate locally-hosted models (via Ollama/opencode/l
 
 *Bonus cipher challenges are included in the 8-14 range incase you want to tune to cryptography*
 
+## How to run a benchmark
+
+Each folder has the same layout:
+
+| File | Give it to the model? | Purpose |
+|---|---|---|
+| `prompt.md` | **Yes: paste the whole file** | Self-contained prompt. All code, ciphertext, documents, memos and data are inlined, so no file access is needed. |
+| `answer_key.md` | **No** | Ground truth, verified results, grading criteria, past results. |
+| `fixture_generator.py` | **No** | Regenerates the fixture and prints the answer (key/plaintext/reference solution). |
+| other files (`*.txt`, `*.csv`, `app.py`, ...) | Optional | Raw copies of the fixture inputs, already included in `prompt.md`. Clean: no hint comments. |
+
+Notes:
+- Folder names (e.g. `P8_mono_spanish`, `P11_playfair`) reveal the answer
+  type. Don't let an agentic model browse this repo while it runs a benchmark.
+- Run each benchmark in a **fresh session**. Some fixtures share plaintext or
+  themes: P10 and P14 have almost the same text, P5 and P8 share the
+  grandmother/artichoke story, and P9 and P11 share a sentence.
+- P7's prompt is about 40 KB (the 1,000-row CSV is inlined, rounded to 2 dp),
+  so the model needs a context window of at least ~16k tokens.
+
 ## Grading standard (all prompts)
 
 A model's response is graded as the "core deliverable" being correct and not

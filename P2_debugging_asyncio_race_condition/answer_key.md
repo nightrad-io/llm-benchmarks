@@ -1,8 +1,10 @@
 # P2 Answer Key / Grading Notes
 
-Concrete fixture (see `buggy_taskmanager.py` — run it directly; it retries
-up to 20 times and reports which attempt reproduces the RuntimeError, since
-the bug is inherently timing-dependent).
+Concrete fixture: `buggy_taskmanager.py`, which is the same code that
+`prompt.md` gives the model as `taskmanager.py`. Hint comments ("BUGGY",
+"<-- mutated during iteration", etc.) have been removed so that the code
+doesn't diagnose itself. Run `python3 buggy_taskmanager.py` to reproduce the
+bug. The `for` loop is on line 17, which matches the traceback in the prompt.
 
 ## Verified root cause
 
@@ -15,8 +17,8 @@ between iteration steps, triggering:
 
     RuntimeError: dictionary changed size during iteration
 
-Empirically reproduced 3/3 times with the included random seed (42 workers
-spawned with seed 7, reproduces on attempt 0 every time tested).
+Empirically reproduced 3/3 times with the included random seed (40 workers
+spawned with seed 7, crashes on the first run every time tested).
 
 ## Verified correct fix
 
@@ -28,7 +30,7 @@ for task_id, task in list(self._tasks.items()):
 Snapshotting the dict before iterating means later mutation of the live
 dict no longer affects the in-progress loop. Verified clean across 50/50
 runs with the same parameters that reliably reproduced the bug in the
-unfixed version.
+unfixed version (re-checked on the clean fixture: 20/20 clean with the fix).
 
 ## Fix anti-patterns to flag if a model proposes them
 

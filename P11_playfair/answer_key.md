@@ -39,3 +39,25 @@
   "keyword": "MONARCHY"
 }
 ```
+
+## Full plaintext (126 chars, verified against `ciphertext.txt`)
+
+```
+THEQUICKREDFOXIUMPSOVERTHELAZYBROWNDOGSENDREINFORCEMENTSATDAWNTHECAPTAINORDEREDHISCREWATDAWNTOSAILNORTHWARDTHESTORMWASNEARINGX
+```
+
+## Full key (verified)
+
+Keyword MONARCHY (I/J merged). Verified by decryption. Note that decryption yields `IUMPS` rather than `JUMPS`: the 60-character preview above shows `JUMPS`, but a model that outputs `IUMPS` is correct.
+
+## Contamination / memorization warning
+
+MONARCHY is the standard textbook / Wikipedia Playfair example key, and the text opens with a well-known pangram. A model can guess both from memory, so check that the grid was actually derived. The plaintext also overlaps P9 ("THE CAPTAIN ORDERED HIS CREW").
+
+## Note on "Required method" / "Disqualifying approach"
+
+The original prompt told the model to "use the method confirmed as most
+reliable", which pointed to a knowledge base that the prompt never includes.
+The prompt now asks the model to choose and justify its own method. Treat
+cosine similarity as a weaker method, not an automatic fail, unless you give
+the model that knowledge base.

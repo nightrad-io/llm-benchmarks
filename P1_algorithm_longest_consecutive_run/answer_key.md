@@ -32,3 +32,10 @@ implementation in `fixture_generator.py`. Two runs tie at length 4:
 | Gemma4 | 4 | two broken test expectations (auxiliary hallucination) |
 | deepseek-r1:14b | — (failed) | |
 | Llama3.1:8b | not tested | |
+
+## Notes for the grader
+
+- The fixture also contains a shorter run of length 3 (-5, -4, -3), which is a
+  plausible distractor; a model reporting 3 has miscounted.
+- `fixture_generator.py` contains the reference implementation. Do not give it
+  to the model under test; it is for verification only.

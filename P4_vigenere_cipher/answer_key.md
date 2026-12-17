@@ -46,3 +46,10 @@ Every model that invoked its code-execution tool got the exact correct
 answer. Every model that reasoned about hypothetical output instead of
 executing got it wrong. This is the cleanest "tool-use vs. guessing" signal
 in the whole benchmark suite.
+
+## Plaintext (first 80 chars, verified by decrypting `ciphertext.txt` with CIPHER)
+
+`THEOLDLIGHTHOUSESTOODALONEONTHEROCKYPOINTWHERETHECOLDATLANTICWINDNEVERSEEMEDTORE...`
+
+Full plaintext: run `python3 fixture_generator.py`. Do not give that script to
+the model under test, because it contains the key and the plaintext.

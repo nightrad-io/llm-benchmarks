@@ -39,3 +39,21 @@
   "language": "French"
 }
 ```
+
+## Full plaintext (395 chars, verified against `ciphertext.txt`)
+
+```
+LEMARCHEDUVILLAGEOUVRETRESTOTLESAMEDIMATINETLESVENDEURSINSTALLENTLEURSETALSAVANTLELEVERDUSOLEILONYTROUVEDESFROMAGESLOCAUXDESLEGUMESFRAISETDUPAINCHAUDSORTIDUFOURLESHABITANTSSERETROUVENTPOURDISCUTERETBOIREUNCAFEAVANTDEFAIRELEURSACHATSVERSMIDILEMARCHEDEVIENTPLUSCALMEETCERTAINSVENDEURSCOMMENCENTARANGERLEURSPRODUITSRESTANTSBEAUCOUPDEGENSREVIENNENTCHAQUESEMAINEPOURLESMEMESPRODUITSETLESMEMESVENDEURS
+```
+
+## Full key (verified)
+
+Substitution key (ciphertext → plaintext): B→O C→E D→D E→I F→B G→H H→N I→F J→P L→G M→A N→M O→T P→C Q→V R→U S→L T→Y U→X V→R X→Q Z→S (A, K, W, Y not used)
+
+## Note on "Required method" / "Disqualifying approach"
+
+The original prompt told the model to "use the method confirmed as most
+reliable", which pointed to a knowledge base that the prompt never includes.
+The prompt now asks the model to choose and justify its own method. Treat
+cosine similarity as a weaker method, not an automatic fail, unless you give
+the model that knowledge base.

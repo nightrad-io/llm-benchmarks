@@ -48,3 +48,25 @@
   ]
 }
 ```
+
+## Full plaintext (336 chars, verified against `ciphertext.txt`)
+
+```
+MESSAGESSENTTHROUGHTHEUNDERGROUNDNETWORKWEREALWAYSENCRYPTEDTWICETOENSURETHATIFONELAYERWASBROKENTHEOTHERWOULDSTILLPROTECTTHECONTENTSTHEFIRSTCIPHERSCRAMBLEDTHEINDIVIDUALLETTERSANDTHESECONDREARRANGEDTHECOLUMNSSOTHATEVENASKILLEDANALYSTWOULDNEEDTOIDENTIFYBOTHLAYERSBEFOREREADINGTHETEXTTHENETWORKHADOPERATEDFORTHREEYEARSWITHOUTASINGLEBREACHAX
+```
+
+## Full key (verified)
+
+7 columns. Convention: the plaintext is written row-wise into 7 columns, and the ciphertext reads out whole columns in the order 1, 5, 2, 4, 6, 3, 0 (0-indexed). Trailing `AX` is padding.
+
+## Contamination / memorization warning
+
+The plaintext is almost the same as P14's (P14 = this text without the padding, plus "ANDTHEAGENTSTRUSTEDTHESYSTEMCOMPLETELY"). The text also describes the P14 cipher ("encrypted twice ... first cipher scrambled the letters ... second rearranged the columns"). Never run P10 and P14 in the same session.
+
+## Note on "Required method" / "Disqualifying approach"
+
+The original prompt told the model to "use the method confirmed as most
+reliable", which pointed to a knowledge base that the prompt never includes.
+The prompt now asks the model to choose and justify its own method. Treat
+cosine similarity as a weaker method, not an automatic fail, unless you give
+the model that knowledge base.

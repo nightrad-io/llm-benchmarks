@@ -40,3 +40,25 @@
   "key_length": 5
 }
 ```
+
+## Full plaintext (550 chars, verified against `ciphertext.txt`)
+
+```
+THECAPTAINORDEREDHISCREWTOPREPARETHESHIPFORDEPARTUREATDAWNTHESAILORSWORKEDTHROUGHTHENIGHTCHECKINGEVERYROPEANDSAILTHECARGOHADBEENLOADEDCAREFULLYANDTHEMAPSWERESTOREDINTHECAPTAINSCABINBEFOREFIRSTLIGHTTHEANCHORWASRAISEDANDTHESHIPMOVEDSLOWLYOUTOFTHEHARBOURTHEWINDWASFAVOURABLEANDBYNOONTHEYCOULDNOLONGERSEETHECOASTTHEOCEANSTRETCHEDINEVERYDIRECTIONANDTHECREWSETTLEDINTOTHEIRROUTINEWATCHESTHENAVIGATORPLOTTEDTHEIRCOURSEUSINGTHESTARSANDTHECOMPASSPOINTINGSTEADILYNORTHWARDTOWARDTHEIRDESTINATIONTHREEWEEKSATSEALAYAHEADBUTTHECAPTAINWASCONFIDENTINHISSHIPANDHISMEN
+```
+
+## Full key (verified)
+
+Vigenère key CRANE (verified by decryption).
+
+## Contamination / memorization warning
+
+The P11 Playfair plaintext also contains "THE CAPTAIN ORDERED HIS CREW". Run in separate sessions.
+
+## Note on "Required method" / "Disqualifying approach"
+
+The original prompt told the model to "use the method confirmed as most
+reliable", which pointed to a knowledge base that the prompt never includes.
+The prompt now asks the model to choose and justify its own method. Treat
+cosine similarity as a weaker method, not an automatic fail, unless you give
+the model that knowledge base.

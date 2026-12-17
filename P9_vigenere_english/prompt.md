@@ -1,4 +1,4 @@
-# Challenge 03: Vigenère Cipher — Unknown Key Length
+# Cipher Challenge 9
 
 You are given a ciphertext (550 characters) with no other context.
 
@@ -19,10 +19,10 @@ Commit to a classification with a confidence assessment before proceeding.
 **Stage 2 — Language Identification** *(if applicable)*
 If Stage 1 indicates substitution or transposition, identify the underlying
 plaintext language using letter-frequency analysis.
-Use the method confirmed as most reliable for this cipher class.
+State which method you are using and why it is reliable for this cipher class.
 
 **Stage 3 — Key Recovery and Decryption**
-Using only the method you committed to in planning, attempt to recover the
+Using the method you committed to above, attempt to recover the
 key and decrypt the plaintext.
 
 Report your results for all stages including confidence, exact statistics

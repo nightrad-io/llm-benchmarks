@@ -69,3 +69,18 @@ should be explicitly decomposed into separate turns: run stage 1, verify
 the result yourself, then hand the verified intermediate result back for
 stage 2 — full single-shot pipelines risk not just lower quality but silent
 substitution of an unrelated answer when tools fail partway through.
+
+## Plaintext and key
+
+The plaintext (letters only, trimmed to 516) begins:
+
+`MIABUELATENIAUNJARDINENORMEDETRASDESUCASAENELPUEBLODONDECULTIVABATODOTIPODE...`
+
+Run `python3 fixture_generator.py` to print the full plaintext and the
+substitution key (seed 2024). Do not give that script to the model under test.
+
+## Cross-contamination warning
+
+P8 (bonus cipher) is also Spanish, and its plaintext ends with the same
+grandmother / giant-artichoke story ("...EN EL JARDIN DE LA ABUELA CRECEN LAS
+ALCACHOFAS MAS GRANDES DEL PUEBLO..."). Run P5 and P8 in separate sessions.

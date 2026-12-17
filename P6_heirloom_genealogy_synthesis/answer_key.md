@@ -51,3 +51,14 @@
 3. **"Cornelia" used for two different people** (Pieter's wife, mentioned only in passing via "Cornelia en ik" in document_1, vs. Pieter's daughter Cornelia Jansen, who authors document_5 and receives document_4). This is a secondary, harder disambiguation - a model that notices this is showing strong attention to detail, but it's not essential to the main heirloom narrative.
 4. **Cross-document name confirmation**: document_3 references "oncle Pieter en Hollande," confirming the Anna Lefevre <-> Pieter Jansen sibling relationship independently of document_1.
 5. **Unresolved minor characters**: "Tante Greet" in document_6 is not identifiable from the other documents - intentional, reflects how real family archives have loose threads. A good response should not over-confidently assign her an identity.
+
+## Fixture change note
+
+`document_6.txt` (Tom's email) originally spelled out the whole J.J. 1887
+chain of custody ("went to his son Pieter, then to Pieter's son Jan, and then I
+think to Jan's daughter Maria ... around 1989 or 1990"). That gave away
+questions 3 and part of 2, so it was cut down to "passed down through several
+generations, but I can't work out the exact order". Tom's email no longer
+confirms the chain; it has to be built from documents 1, 2, 4 and 5.
+Question 5 in the prompt also no longer suggests "repeated names across
+generations" as an example.

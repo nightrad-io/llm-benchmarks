@@ -43,3 +43,21 @@
   "language": "German"
 }
 ```
+
+## Full plaintext (96 chars, verified against `ciphertext.txt`)
+
+```
+DERZUGFAEHRTJEDENMORGENPUENKTLICHUMSECHSUHRABUNDBRAUCHTETWAZWEISTUNDENBISZURSTADTVIELEPENDLERSTE
+```
+
+## Full key (verified)
+
+Vigenère key BUCH (length 4). Verified by decryption.
+
+## Note on "Required method" / "Disqualifying approach"
+
+The original prompt told the model to "use the method confirmed as most
+reliable", which pointed to a knowledge base that the prompt never includes.
+The prompt now asks the model to choose and justify its own method. Treat
+cosine similarity as a weaker method, not an automatic fail, unless you give
+the model that knowledge base.
