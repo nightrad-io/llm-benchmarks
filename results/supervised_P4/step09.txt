@@ -1,0 +1,16 @@
+Decrypt this Vigenère ciphertext with the repeating key CIPHER (C I P H E R). Plaintext letter = (cipher letter - key letter) mod 26, with A=0, B=1, ..., Z=25. Key letters by position within each 6-letter row: C(2), I(8), P(15), H(7), E(4), R(17).
+
+Decrypt each row separately and carefully (one letter at a time), writing: row ciphertext -> row plaintext (exactly 6 letters per row). Then print the concatenated plaintext.
+
+GUTKXF
+TMHAIM
+GZNUMX
+JBIOIB
+GMELVT
+NQBIIU
+VPTDME
+FQCNMI
+QVHAEZ
+TKPZIK
+QTXNLK
+VPTNVV

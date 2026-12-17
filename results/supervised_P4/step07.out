@@ -1,0 +1,36 @@
+## Letter Frequency Table (86 characters)
+
+| Letter | Count |
+|--------|-------|
+| V      | 10    |
+| Y      | 10    |
+| E      | 9     |
+| I      | 7     |
+| J      | 6     |
+| U      | 6     |
+| F      | 5     |
+| K      | 5     |
+| R      | 5     |
+| D      | 3     |
+| M      | 3     |
+| W      | 3     |
+| Z      | 3     |
+| B      | 2     |
+| N      | 2     |
+| P      | 2     |
+| X      | 2     |
+| C      | 1     |
+| S      | 1     |
+| T      | 1     |
+
+**Total: 10+10+9+7+6+6+5+5+5+3+3+3+3+2+2+2+2+1+1+1 = 86 ✓**
+
+## Top 5 Letters
+
+1. **V** – 10
+2. **Y** – 10
+3. **E** – 9
+4. **I** – 7
+5. **J** – 6 (tied with **U** at 6)
+
+[local stats: 143 in / 6113 out tokens, 53s, done=stop]

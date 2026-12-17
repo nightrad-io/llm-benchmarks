@@ -1,0 +1,56 @@
+Below is a ciphertext split into numbered blocks of 10 letters. Block k (starting at k=0) covers character positions 10k to 10k+9 (0-based).
+
+0: VPTVPUNQVO
+1: XYQCHLWKQW
+2: SHPFPMDUXY
+3: GZDJOPRWXU
+4: XNJMGLXYGK
+5: DSHRVTPUXZ
+6: EEXUHEGDTY
+7: WVGUTKXFTM
+8: HAIMGZNUMX
+9: JBIOIBGMEL
+10: VTNQBIIUVP
+11: TDMEFQCNMI
+12: QVHAEZTKPZ
+13: IKQTXNLKVP
+14: TNVVCBAHRK
+15: GZCIIWQZTA
+16: LVNIHAXICK
+17: TVJUCGAPKY
+18: VNPKIUHZDT
+19: XYGETZXVTV
+20: HRCJJQEZJR
+21: TWJASEVPTK
+22: EIMEPAIIFM
+23: ELRUGLDUXY
+24: CBHAIRFGQL
+25: EDVWLHVEVP
+26: TTENCGUYSD
+27: VPTQEXIMSY
+28: IVHBWHXYCL
+29: RSEZOMSZSD
+30: CVNCIJUMAZ
+31: MEAMPYWCQV
+32: VWEJVBWLOV
+33: GXTYLRFTXC
+34: IUVPTYIWQZ
+35: IOMIVGNLEI
+36: UICKOEGETC
+37: IIAKGLEBQN
+38: IOIFNLIVAV
+39: TICKIMGZNT
+40: SFFWUALVTM
+41: HAPVUAHLES
+42: GTDDSEUBDY
+43: QPPQVOXJVP
+44: TDEMGARYEJ
+45: JMSHKRKVHA
+46: XYGZDJOJYQ
+47: IOEWQZRLXY
+48: CBHOSFMBWL
+49: ZVTGUVYEFI
+50: IPSEUJJAXY
+51: GTXNLKPMKL
+
+Task: Find EVERY occurrence of the three-letter sequence V P T (in that order, possibly spanning two adjacent blocks, e.g. "..VP" at end of one block followed by "T.." at the start of the next). For each occurrence give the 0-based position of the V. Then list the differences between consecutive positions. Then compute the greatest common divisor of all those differences. Give the final answer as: positions, differences, GCD.

@@ -1,0 +1,3 @@
+Below is a string of 87 letters (grouped in 10s for readability; ignore the spaces). Count how many times each letter appears. Output a table of ONLY the letters that appear, sorted by count descending, and give the total of all counts (it must equal 87; if not, recount). Then list the top 5 letters.
+
+TVHSDDXGDP XTTHNIEBTC HPXTACTHTA PDTHEJTPED HQLTUTSWRS NAPVWTXTIN CTGIICNUHH DDVTRSHDIR HWUIJXK

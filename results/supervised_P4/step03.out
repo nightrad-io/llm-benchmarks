@@ -1,0 +1,38 @@
+## Letter Counts
+
+I removed the spaces and counted each of the 87 characters (9 groups: eight of 10 + one of 7).
+
+| Letter | Count |
+|--------|-------|
+| M | 12 |
+| Z | 9 |
+| B | 8 |
+| P | 8 |
+| Q | 6 |
+| G | 5 |
+| T | 5 |
+| V | 5 |
+| W | 5 |
+| E | 4 |
+| I | 4 |
+| K | 4 |
+| L | 3 |
+| A | 2 |
+| N | 2 |
+| C | 1 |
+| D | 1 |
+| J | 1 |
+| U | 1 |
+| X | 1 |
+
+**Total: 87 ✓**
+
+## Top 5 Letters
+
+1. **M** – 12
+2. **Z** – 9
+3. **B** – 8
+4. **P** – 8
+5. **Q** – 6
+
+[local stats: 140 in / 6765 out tokens, 60s, done=stop]

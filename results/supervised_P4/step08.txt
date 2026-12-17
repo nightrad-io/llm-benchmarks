@@ -1,0 +1,16 @@
+Decrypt this Vigenère ciphertext with the repeating key CIPHER (C I P H E R). Plaintext letter = (cipher letter - key letter) mod 26, with A=0, B=1, ..., Z=25. The key letters apply cyclically: 1st letter uses C(2), 2nd I(8), 3rd P(15), 4th H(7), 5th E(4), 6th R(17), then repeat.
+
+The ciphertext is given in rows of 6 letters; each row starts a new key cycle. Decrypt each row, writing the output as: row ciphertext -> row plaintext. Then print the concatenated plaintext.
+
+VPTVPU
+NQVOXY
+QCHLWK
+QWSHPF
+PMDUXY
+GZDJOP
+RWXUXN
+JMGLXY
+GKDSHR
+VTPUXZ
+EEXUHE
+GDTYWV

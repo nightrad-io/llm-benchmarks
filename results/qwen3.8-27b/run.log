@@ -1,0 +1,10 @@
+P1 28.4 s 186 in 2300 out stop 
+P2 21.7 s 386 in 1809 out stop 
+P3 81.5 s 579 in 6279 out stop 
+P4 369.0 s 396 in 32371 out length 
+P5 369.9 s 1602 in 31166 out length 
+P6 188.3 s 1785 in 14788 out stop 
+P7 0.0 s None in None out None <HTTPError 400: 'Bad Request'>
+P8 258.0 s 572 in 26818 out stop 
+P9 344.7 s 576 in 32188 out length 
+P10 320.9 s 430 in 32335 out length 
